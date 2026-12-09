@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "id": "MH-H2ORK31",
+    "createdAt": "2026-12-09T18:39:24.896Z",
+    "courseSlug": "html-css-basics",
+    "courseTitle": "Test course",
+    "status": "pending"
+  }
+]
