@@ -1,13 +1,1 @@
-[
-  {
-    "id": "MH-ASOPT49",
-    "createdAt": "2026-12-09T15:43:40.577Z",
-    "name": "Test Enrolment",
-    "phone": "01000000000",
-    "courseSlug": "html-css-basics",
-    "courseTitle": "HTML and CSS basics",
-    "reference": "TEST-REF-MH1",
-    "note": "verification row",
-    "status": "pending"
-  }
-]
+[]
