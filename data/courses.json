@@ -1,0 +1,506 @@
+[
+  {
+    "slug": "html-css-basics",
+    "category": "web",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "HTML and CSS from zero",
+      "desc": "Build a clean page structure and style it without a framework.",
+      "long": "You start with real markup, then learn the box model, spacing and one page layout you can reuse anywhere."
+    },
+    "ar": {
+      "title": "HTML و CSS من الصفر",
+      "desc": "ابني هيكل صفحة نظيف ونسّقه بدون فريمورك.",
+      "long": "تبدأ بماركب حقيقي، وبعدها تتعلم الـ box model والمسافات وتخطيط صفحة واحد تقدر تعيد استخدامه في أي مكان."
+    },
+    "lessons": [
+      {
+        "slug": "structure",
+        "en": {
+          "title": "Page structure",
+          "body": "A page is a tree of elements. Start with header, main and footer, then fill main with sections. Keep one h1 per page and use headings in order, because that is what screen readers and search engines read first."
+        },
+        "ar": {
+          "title": "هيكل الصفحة",
+          "body": "الصفحة شجرة من العناصر. ابدأ بـ header و main و footer، وبعدها املا main بأقسام. خلي فيه h1 واحد في الصفحة واستخدم العناوين بالترتيب، لأن ده اللي قارئ الشاشة ومحركات البحث بيقروه الأول."
+        },
+        "minutes": 12,
+        "quiz": [
+          {
+            "q": {
+              "en": "How many h1 elements should a page normally have?",
+              "ar": "كام عنصر h1 المفروض يكون في الصفحة؟"
+            },
+            "options": [
+              {
+                "en": "One",
+                "ar": "واحد"
+              },
+              {
+                "en": "As many as sections",
+                "ar": "بعدد الأقسام"
+              },
+              {
+                "en": "None",
+                "ar": "ولا واحد"
+              }
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "slug": "box",
+        "en": {
+          "title": "The box model",
+          "body": "Every element is a box: content, padding, border, margin. Set box-sizing to border-box once and widths stop surprising you. Padding pushes content inward, margin pushes neighbours away."
+        },
+        "ar": {
+          "title": "الـ box model",
+          "body": "كل عنصر صندوق: محتوى و padding و border و margin. خلي box-sizing بـ border-box مرة واحدة والعرض ما يفاجئكش. الـ padding يزق المحتوى لجوه والـ margin يزق اللي حواليك."
+        },
+        "minutes": 14,
+        "quiz": [
+          {
+            "q": {
+              "en": "What does box-sizing: border-box change?",
+              "ar": "box-sizing: border-box بيغيّر إيه؟"
+            },
+            "options": [
+              {
+                "en": "Width includes padding and border",
+                "ar": "العرض يشمل الـ padding والـ border"
+              },
+              {
+                "en": "Removes margins",
+                "ar": "يشيل الـ margin"
+              },
+              {
+                "en": "Nothing visible",
+                "ar": "مفيش حاجة ظاهرة"
+              }
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "slug": "layout",
+        "en": {
+          "title": "One honest layout",
+          "body": "Use a container with a max width, a grid for cards, and a single breakpoint. Two columns above 900px, one below. That is enough for most pages and it stays readable."
+        },
+        "ar": {
+          "title": "تخطيط واحد نظيف",
+          "body": "استخدم حاوية بعرض أقصى، وgrid للكروت، ونقطة تحول واحدة. عمودين فوق 900px وعمود تحت. ده كفاية لأغلب الصفحات ويفضل مقروء."
+        },
+        "minutes": 16
+      }
+    ]
+  },
+  {
+    "slug": "javascript-first-steps",
+    "category": "web",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "JavaScript first steps",
+      "desc": "Variables, functions and events, with small exercises that run in the browser.",
+      "long": "The parts of JavaScript you use every day, explained with examples you can type into the console."
+    },
+    "ar": {
+      "title": "أول خطوات JavaScript",
+      "desc": "متغيرات ودوال وأحداث، بتمارين صغيرة تشتغل في المتصفح.",
+      "long": "الأجزاء اللي بتستخدمها كل يوم في JavaScript، بشرح وأمثلة تقدر تكتبها في الكونسول."
+    },
+    "lessons": [
+      {
+        "slug": "values",
+        "en": {
+          "title": "Values and variables",
+          "body": "Use const by default and let when the value must change. Names describe what the value holds, not its type. Strings, numbers, booleans and arrays cover most everyday work."
+        },
+        "ar": {
+          "title": "القيم والمتغيرات",
+          "body": "استخدم const في الأساس و let لما القيمة تتغير. الاسم يوصف القيمة اللي جواه مش نوعها. النصوص والأرقام والبوليان والمصفوفات تغطي أغلب الشغل اليومي."
+        },
+        "minutes": 12,
+        "quiz": [
+          {
+            "q": {
+              "en": "Which keyword should you reach for first?",
+              "ar": "تبدأ بأي كلمة مفتاحية؟"
+            },
+            "options": [
+              {
+                "en": "const",
+                "ar": "const"
+              },
+              {
+                "en": "var",
+                "ar": "var"
+              },
+              {
+                "en": "let",
+                "ar": "let"
+              }
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "slug": "functions",
+        "en": {
+          "title": "Functions that do one thing",
+          "body": "A function should do one job and say what it returns. Keep them small enough to read in one screen. Pass data in, return a value, avoid changing things outside the function."
+        },
+        "ar": {
+          "title": "دوال تعمل حاجة واحدة",
+          "body": "الدالة تعمل حاجة واحدة وتقول بترجع إيه. خليها صغيرة تقراها في شاشة واحدة. خد البيانات كمدخلات وارجع قيمة، وتجنب تغيير حاجات برا الدالة."
+        },
+        "minutes": 15
+      },
+      {
+        "slug": "events",
+        "en": {
+          "title": "Listening to the page",
+          "body": "addEventListener connects a user action to your code. Read the event, guard against missing elements, and keep the handler short enough to debug."
+        },
+        "ar": {
+          "title": "الاستماع للصفحة",
+          "body": "addEventListener يربط فعل المستخدم بكودك. اقرا الحدث، واحمي نفسك من العناصر الناقصة، وخلي المعالج قصير يسهل تتبعه."
+        },
+        "minutes": 14
+      }
+    ]
+  },
+  {
+    "slug": "excel-for-work",
+    "category": "data",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Spreadsheets for real work",
+      "desc": "Tables, formulas, sorting and one clean summary sheet.",
+      "long": "A practical pass over the spreadsheet skills that save hours: clean tables, dependable formulas, filters and a summary that answers a question."
+    },
+    "ar": {
+      "title": "الشيتات للشغل الحقيقي",
+      "desc": "جداول ومعادلات وترتيب وصفحة ملخص واحدة.",
+      "long": "مرور عملي على مهارات الشيت اللي توفر ساعات: جداول نظيفة، معادلات تعتمد عليها، فلاتر، وملخص يجاوب على سؤال."
+    },
+    "lessons": [
+      {
+        "slug": "tables",
+        "en": {
+          "title": "One table, one row per record",
+          "body": "Do not merge cells inside data. One header row, one record per row, no blank rows. Everything else (filters, pivot tables, formulas) depends on that shape."
+        },
+        "ar": {
+          "title": "جدول واحد وسطر لكل سجل",
+          "body": "ما تدمجش خلايا جوه البيانات. سطر عناوين واحد، سجل في كل سطر، ومفيش سطور فاضية. كل حاجة تانية بتعتمد على الشكل ده."
+        },
+        "minutes": 13,
+        "quiz": [
+          {
+            "q": {
+              "en": "Why avoid merged cells in data?",
+              "ar": "ليه نتجنب دمج الخلايا في البيانات؟"
+            },
+            "options": [
+              {
+                "en": "They break filters and formulas",
+                "ar": "بتكسر الفلاتر والمعادلات"
+              },
+              {
+                "en": "They look bad",
+                "ar": "شكلها وحش"
+              },
+              {
+                "en": "They are slower to type",
+                "ar": "بطيئة في الكتابة"
+              }
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "slug": "formulas",
+        "en": {
+          "title": "Formulas you can trust",
+          "body": "Use references instead of typed numbers, name your ranges, and wrap lookups so a missing value returns something readable instead of an error."
+        },
+        "ar": {
+          "title": "معادلات تثق فيها",
+          "body": "استخدم مراجع بدل أرقام مكتوبة، وسمّي النطاقات، وغلّف دوال البحث بحيث القيمة الناقصة ترجع حاجة مفهومة بدل خطأ."
+        },
+        "minutes": 16
+      },
+      {
+        "slug": "summary",
+        "en": {
+          "title": "A summary that answers",
+          "body": "A summary sheet should answer one question per block: how much, how many, compared to what. Keep it small, label every number and date."
+        },
+        "ar": {
+          "title": "ملخص يجاوب",
+          "body": "صفحة الملخص تجاوب سؤال واحد لكل بلوك: قد إيه، كام، مقارنة بإيه. خليها صغيرة وسمّي كل رقم وتاريخ."
+        },
+        "minutes": 15
+      }
+    ]
+  },
+  {
+    "slug": "small-business-basics",
+    "category": "business",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Running a small shop",
+      "desc": "Costing, pricing and keeping records you can trust.",
+      "long": "How to price a product, track what you spent, and keep records that survive a bad month."
+    },
+    "ar": {
+      "title": "إدارة مشروع صغير",
+      "desc": "التكلفة والتسعير وسجلات تقدر تثق فيها.",
+      "long": "إزاي تسعّر منتج، تتابع اللي صرفته، وتحتفظ بسجلات تعيش معاك في الشهر الوحش."
+    },
+    "lessons": [
+      {
+        "slug": "cost",
+        "en": {
+          "title": "Know your real cost",
+          "body": "Unit cost is not just the purchase price: add shipping, packaging, fees and the time you spend. Write the number down before you set a price."
+        },
+        "ar": {
+          "title": "اعرف تكلفتك الحقيقية",
+          "body": "تكلفة الوحدة مش سعر الشراء بس: زوّد الشحن والتغليف والرسوم والوقت. اكتب الرقم قبل ما تحدد السعر."
+        },
+        "minutes": 14,
+        "quiz": [
+          {
+            "q": {
+              "en": "What belongs in unit cost?",
+              "ar": "إيه اللي يدخل في تكلفة الوحدة؟"
+            },
+            "options": [
+              {
+                "en": "Purchase price plus shipping, packaging and fees",
+                "ar": "سعر الشراء مع الشحن والتغليف والرسوم"
+              },
+              {
+                "en": "Only the purchase price",
+                "ar": "سعر الشراء بس"
+              },
+              {
+                "en": "Whatever the competitor charges",
+                "ar": "اللي المنافس بياخده"
+              }
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "slug": "price",
+        "en": {
+          "title": "Price with a margin you can defend",
+          "body": "Pick a margin, then check what the market pays. If the two disagree, change the offer (size, bundle, delivery) before you cut the margin to nothing."
+        },
+        "ar": {
+          "title": "سعّر بهامش تدافع عنه",
+          "body": "حدد هامش، وبعدها شوف السوق بيدفع كام. لو الاتنين مختلفين، غيّر العرض (حجم، باقة، توصيل) قبل ما تنزل بالهامش للأرض."
+        },
+        "minutes": 15
+      },
+      {
+        "slug": "records",
+        "en": {
+          "title": "Records that survive",
+          "body": "Every sale and every expense on the same day it happens, with a date, an amount and one word about what it was. Boring records beat a perfect memory."
+        },
+        "ar": {
+          "title": "سجلات تعيش",
+          "body": "كل بيعة وكل مصروف في نفس اليوم، بتاريخ ومبلغ وكلمة عن السبب. السجلات المملة أحسن من ذاكرة مثالية."
+        },
+        "minutes": 12
+      }
+    ]
+  },
+  {
+    "slug": "arabic-writing",
+    "category": "language",
+    "level": {
+      "en": "Intermediate",
+      "ar": "متوسط"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 1,
+    "en": {
+      "title": "Clear Arabic writing",
+      "desc": "Shorter sentences, one idea per paragraph, no filler.",
+      "long": "Practical editing: cut what does not carry meaning, put the point first, and keep the tone even."
+    },
+    "ar": {
+      "title": "كتابة عربية واضحة",
+      "desc": "جمل أقصر، فكرة واحدة في كل فقرة، بدون حشو.",
+      "long": "تحرير عملي: اشيل اللي مالوش معنى، حط الفكرة الأول، وخلي النبرة ثابتة."
+    },
+    "lessons": [
+      {
+        "slug": "cut",
+        "en": {
+          "title": "Cut first",
+          "body": "Most drafts get better by removing a third. Delete greetings that add nothing, repeated adjectives, and sentences that only announce what comes next."
+        },
+        "ar": {
+          "title": "اشيل الأول",
+          "body": "أغلب المسودات تتحسن لما تشيل التلت. اشيل التحيات اللي مالهاش لازمة، والصفات المكررة، والجمل اللي بتعلن بس عن اللي جاي."
+        },
+        "minutes": 10
+      },
+      {
+        "slug": "point",
+        "en": {
+          "title": "Put the point first",
+          "body": "Say the thing, then explain it. A reader who stops after one line should still know what you wanted."
+        },
+        "ar": {
+          "title": "حط الفكرة الأول",
+          "body": "قول الحاجة وبعدها اشرحها. القارئ اللي يقف بعد سطر لازم يعرف إنت عايز إيه."
+        },
+        "minutes": 11,
+        "quiz": [
+          {
+            "q": {
+              "en": "Where does the main point go?",
+              "ar": "الفكرة الأساسية تتحط فين؟"
+            },
+            "options": [
+              {
+                "en": "First",
+                "ar": "في الأول"
+              },
+              {
+                "en": "At the end",
+                "ar": "في الآخر"
+              },
+              {
+                "en": "In the middle",
+                "ar": "في النص"
+              }
+            ],
+            "answer": 0
+          }
+        ]
+      },
+      {
+        "slug": "tone",
+        "en": {
+          "title": "Keep the tone even",
+          "body": "One register per piece. Do not switch between formal and street Arabic mid-paragraph, and avoid words you would not say out loud."
+        },
+        "ar": {
+          "title": "خلي النبرة ثابتة",
+          "body": "نبرة واحدة في النص. ما تتنقلش بين الفصحى والعامية في نفس الفقرة، وابعد عن كلمات مش هتقولها بصوتك."
+        },
+        "minutes": 9
+      }
+    ]
+  },
+  {
+    "slug": "figma-layout",
+    "category": "design",
+    "level": {
+      "en": "Beginner",
+      "ar": "مبتدئ"
+    },
+    "instructor": {
+      "en": "Ahmed Essam",
+      "ar": "احمد عصام"
+    },
+    "hours": 2,
+    "en": {
+      "title": "Layout in Figma",
+      "desc": "Spacing, type scale and a component set that stays tidy.",
+      "long": "Set a spacing scale, pick two fonts, and build components you can actually reuse without a mess."
+    },
+    "ar": {
+      "title": "التخطيط في فيجما",
+      "desc": "مسافات ومقاسات خط ومكوّنات تفضل مرتبة.",
+      "long": "حدد مقياس مسافات، اختار خطين، وابني مكوّنات تقدر تعيد استخدامها من غير فوضى."
+    },
+    "lessons": [
+      {
+        "slug": "spacing",
+        "en": {
+          "title": "A spacing scale",
+          "body": "Pick four steps (4, 8, 16, 32) and use only those. Spacing that repeats makes a design feel deliberate even before the colours are right."
+        },
+        "ar": {
+          "title": "مقياس مسافات",
+          "body": "اختار أربع خطوات (4، 8، 16، 32) واستخدمهم بس. المسافات المتكررة تخلي التصميم شكله مقصود حتى قبل الألوان."
+        },
+        "minutes": 12
+      },
+      {
+        "slug": "type",
+        "en": {
+          "title": "Two fonts, one scale",
+          "body": "One for headings, one for text. Four sizes: small, body, subtitle, title. Line height around 1.5 for body text keeps Arabic and Latin readable."
+        },
+        "ar": {
+          "title": "خطين ومقاس واحد",
+          "body": "واحد للعناوين وواحد للنص. أربع مقاسات: صغير، نص، عنوان فرعي، عنوان. ارتفاع السطر حوالي 1.5 للنص يخلي العربي واللاتيني مقروءين."
+        },
+        "minutes": 13
+      },
+      {
+        "slug": "components",
+        "en": {
+          "title": "Components that stay tidy",
+          "body": "Name components by what they are, use variants for states, and keep one source per element. Duplicated components are the fastest way to an inconsistent file."
+        },
+        "ar": {
+          "title": "مكوّنات تفضل مرتبة",
+          "body": "سمّي المكوّنات بحسب وظيفتها، استخدم الفاريانتس للحالات، وخلي مصدر واحد لكل عنصر. المكوّنات المكررة أسرع طريق لملف مش متسق."
+        },
+        "minutes": 14
+      }
+    ]
+  }
+]
