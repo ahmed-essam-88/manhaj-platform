@@ -13,7 +13,7 @@ export default async function CoursePage({ params }) {
     <h1 style={{ marginTop: 12, fontSize: 'clamp(28px,4vw,44px)' }}>{c.title}</h1>
     <p style={{ color: 'var(--ink-2)', marginTop: 10, maxWidth: 640 }}>{c.desc}</p>
     <p className="meta" style={{ marginTop: 10 }}>{course.lessons.length} {d.course.lessons} · {mins} {d.course.minutes} · {d.course.level}: {(course.level[locale] || course.level.en)} · {d.course.free}</p>
-    <p style={{ marginTop: 22 }}><Link className="btn primary" href={`/${locale}/learn/${course.slug}/${course.lessons[0].slug}`}>{d.course.start}</Link></p>
+    <p style={{ marginTop: 22, display: 'flex', gap: 10, flexWrap: 'wrap' }}><Link className="btn primary" href={`/${locale}/learn/${course.slug}/${course.lessons[0].slug}`}>{d.course.start}</Link><Link className="btn" href={`/${locale}/enroll/${course.slug}`}>{d.enroll.title}</Link></p>
     <h2 style={{ marginTop: 40, marginBottom: 12 }}>{d.course.curriculum}</h2>
     <ol className="curriculum">{course.lessons.map((l, i) => (
       <li key={l.slug}><Link href={`/${locale}/learn/${course.slug}/${l.slug}`}>
